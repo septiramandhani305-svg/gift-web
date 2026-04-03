@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For You 💌</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== PAGE 1 ===== */
+.page1 {
+  background: #3e2723;
+  color: #d7a86e;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 50px;
+  z-index: 2;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #d7a86e;
+  color: #2c1b18;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ===== LOVE CHAOS MAX ===== */
+.hearts span {
+  position: absolute;
+  top: -100px;
+  animation: fall linear infinite;
+}
+
+/* ukuran random */
+.hearts span:nth-child(odd){font-size:15px;}
+.hearts span:nth-child(even){font-size:35px;}
+.hearts span:nth-child(3n){font-size:60px;}
+.hearts span:nth-child(5n){font-size:25px;}
+
+/* warna */
+.hearts span:nth-child(2n){color:#fff;}
+.hearts span:nth-child(3n){color:#8b5e3c;}
+
+/* animasi */
+@keyframes fall {
+  0% { transform: translateY(-150px) rotate(0deg) scale(1);}
+  100% { transform: translateY(100vh) rotate(720deg) scale(0.3);}
+}
+
+/* posisi super banyak */
+.hearts span {
+  left: calc(100% * var(--i));
+  animation-duration: calc(2s + var(--i)*5s);
+}
+
+/* ===== PAGE 2 ===== */
+.page2 {
+  display: none;
+  background: #d7a86e;
+  color: #2c1b18;
+  height: 100vh;
+  text-align: center;
+  padding: 30px;
+}
+
+/* ===== BUNGA BOOM SEKETIKA ===== */
+.flowers span {
+  position: absolute;
+  font-size: 40px;
+  opacity: 0;
+  animation: boom 0.5s ease-out forwards, fall 4s linear infinite;
+}
+
+/* ukuran */
+.flowers span:nth-child(odd){font-size:30px;}
+.flowers span:nth-child(even){font-size:50px;}
+.flowers span:nth-child(3n){font-size:70px;}
+
+/* posisi langsung penuh layar */
+.flowers span {
+  left: calc(100% * var(--i));
+  top: calc(100% * var(--j));
+}
+
+/* efek BOOM */
+@keyframes boom {
+  0% { transform: scale(0); opacity:0;}
+  100% { transform: scale(1); opacity:1;}
+}
+
+/* toggle */
+#toggle:checked ~ .page1 { display: none; }
+#toggle:checked ~ .page2 { display: block; }
+
+h2 {
+  font-family: 'Pacifico', cursive;
+}
+</style>
+</head>
+
+<body>
+
+<input type="checkbox" id="toggle" hidden>
+
+<!-- PAGE 1 -->
+<div class="page1">
+  <h1>Hai Gantengggg 🤎</h1>
+  <label for="toggle" class="btn">Klik aku</label>
+</div>
+
+<!-- LOVE SUPER BANJIR -->
+<div class="hearts">
+  <!-- BANYAK BANGET -->
+  <span style="--i:0.01">🤍</span><span style="--i:0.03">🤎</span>
+  <span style="--i:0.05">🤍</span><span style="--i:0.07">🤎</span>
+  <span style="--i:0.09">🤍</span><span style="--i:0.11">🤎</span>
+  <span style="--i:0.13">🤍</span><span style="--i:0.15">🤎</span>
+  <span style="--i:0.17">🤍</span><span style="--i:0.19">🤎</span>
+  <span style="--i:0.21">🤍</span><span style="--i:0.23">🤎</span>
+  <span style="--i:0.25">🤍</span><span style="--i:0.27">🤎</span>
+  <span style="--i:0.29">🤍</span><span style="--i:0.31">🤎</span>
+  <span style="--i:0.33">🤍</span><span style="--i:0.35">🤎</span>
+  <span style="--i:0.37">🤍</span><span style="--i:0.39">🤎</span>
+  <span style="--i:0.41">🤍</span><span style="--i:0.43">🤎</span>
+  <span style="--i:0.45">🤍</span><span style="--i:0.47">🤎</span>
+  <span style="--i:0.49">🤍</span><span style="--i:0.51">🤎</span>
+  <span style="--i:0.53">🤍</span><span style="--i:0.55">🤎</span>
+  <span style="--i:0.57">🤍</span><span style="--i:0.59">🤎</span>
+  <span style="--i:0.61">🤍</span><span style="--i:0.63">🤎</span>
+  <span style="--i:0.65">🤍</span><span style="--i:0.67">🤎</span>
+  <span style="--i:0.69">🤍</span><span style="--i:0.71">🤎</span>
+  <span style="--i:0.73">🤍</span><span style="--i:0.75">🤎</span>
+  <span style="--i:0.77">🤍</span><span style="--i:0.79">🤎</span>
+  <span style="--i:0.81">🤍</span><span style="--i:0.83">🤎</span>
+  <span style="--i:0.85">🤍</span><span style="--i:0.87">🤎</span>
+  <span style="--i:0.89">🤍</span><span style="--i:0.91">🤎</span>
+  <span style="--i:0.93">🤍</span><span style="--i:0.95">🤎</span>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page2">
+
+  <!-- BUNGA BOOM FULL LAYAR -->
+  <div class="flowers">
+    <span style="--i:0.1; --j:0.1">🌹</span>
+    <span style="--i:0.3; --j:0.2">🌹</span>
+    <span style="--i:0.5; --j:0.3">🌹</span>
+    <span style="--i:0.7; --j:0.4">🌹</span>
+    <span style="--i:0.9; --j:0.5">🌹</span>
+    <span style="--i:0.2; --j:0.6">🌹</span>
+    <span style="--i:0.4; --j:0.7">🌹</span>
+    <span style="--i:0.6; --j:0.8">🌹</span>
+    <span style="--i:0.8; --j:0.9">🌹</span>
+    <span style="--i:0.5; --j:0.5">🌹</span>
+  </div>
+
+  <h2>
+  Semangat yaa! 💪<br><br>
+  Jangan mikir kamu nggak bisa, soalnya… aku aja bisa sayang sama kamu terus 😌<br><br>
+  Dunia emang kadang nyebelin, tapi kamu lebih kuat dari itu kok.<br>
+  Kalau capek, recharge dulu… tapi jangan kayak HP aku yang 1% tiba-tiba mati 😭<br><br>
+  Kamu pasti bisa, aku percaya banget!
+  </h2>
+
+</div>
+
+</body>
+</html>
